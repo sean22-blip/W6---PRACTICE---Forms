@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice 2</title>
+    <link rel="stylesheet" href="p2.css">
+</head>
+
+<body>
+    <form id="form1">
+
+        <div class="container">
+            <div id="header"><b>Create Account</b></div>
+            <div id="top1">
+                <label class="greenTxt" for="firstName">First Name*</label><br>
+                <input type="text" placeholder="enter your first name" id="firstName"><br>
+                <label class="greenTxt" for="lastName">Last Name*</label><br>
+                <input type="text" placeholder="enter your last name" id="lastName">
+            </div>
+            <label class="greenTxt" for="email">Email*</label><br>
+            <input type="email" id="email" placeholder="enter your email"><br>
+            <div id="password">
+                <label class="greenTxt" for="password">Password*</label><br>
+                <input type="password" id="password" placeholder="enter your password"><br>
+                <label class="greenTxt" for="confirmPass">Conform Password*</label><br>
+                <input type="password" id="confirmPass" placeholder="enter your password again"><br>
+            </div>
+            <div id="gender">
+                <label class="greenTxt">Gender:</label>
+                <input type="radio" name="Radio" id="male">
+                <label for="male">Male</label>
+                <input type="radio" name="Radio" id="female">
+                <label for="female">Female</label><br>
+            </div><br>
+            <div id="srce">
+            <label class="greenTxt">Source of income</label><br>
+            <select>
+                <option>Employed</option>
+                <option>Unemployed</option>
+            </select><br>
+            <label for="Income">Income:</label>
+            <input type="range" id="volume" min="0" max="100" value="50" step="5">
+            </div>
+            <label class="greenTxt">Upload Profile Picture</label><br>
+            <input type="file"><br>
+            <label>Bio</label><br>
+            <textarea rows="5" cols="30"></textarea>
+            <button id="Btn1">create</button>
+        </div>
+    </form>
+</body>
+
+</html>
